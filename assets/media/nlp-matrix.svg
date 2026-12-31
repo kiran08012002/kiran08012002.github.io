@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 360" width="620" height="360" role="img" aria-label="Illustrative confusion matrix for a four-class text classifier">
+  <rect width="620" height="360" fill="#F4F1E9"/>
+  <text x="48" y="34" font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace" font-size="10.5" letter-spacing="1.4" fill="#6C6659">CONFUSION MATRIX — 4 CLASSES · ILLUSTRATIVE</text>
+
+  <!-- column labels -->
+  <g font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace" font-size="10" fill="#6C6659" text-anchor="middle">
+    <text x="184" y="70">1</text>
+    <text x="236" y="70">2</text>
+    <text x="288" y="70">3</text>
+    <text x="340" y="70">4</text>
+  </g>
+  <text x="48" y="48" font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace" font-size="10" fill="#8B8578">PREDICTED →</text>
+  <text x="48" y="92" font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace" font-size="10" fill="#8B8578">ACTUAL ↓</text>
+
+  <!-- row labels -->
+  <g font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace" font-size="10" fill="#6C6659" text-anchor="end">
+    <text x="142" y="110">class 1</text>
+    <text x="142" y="162">class 2</text>
+    <text x="142" y="214">class 3</text>
+    <text x="142" y="266">class 4</text>
+  </g>
+
+  <!-- cells: x0=158, y0=78, cell=52 -->
+  <g stroke="#F4F1E9" stroke-width="2">
+    <!-- row 1 -->
+    <rect x="158" y="78"  width="52" height="52" fill="#BE4314"/>
+    <rect x="210" y="78"  width="52" height="52" fill="#E3DCCB"/>
+    <rect x="262" y="78"  width="52" height="52" fill="#EAE5D7"/>
+    <rect x="314" y="78"  width="52" height="52" fill="#E6E0CF"/>
+    <!-- row 2 -->
+    <rect x="158" y="130" width="52" height="52" fill="#E6E0CF"/>
+    <rect x="210" y="130" width="52" height="52" fill="#BE4314" fill-opacity="0.88"/>
+    <rect x="262" y="130" width="52" height="52" fill="#DCD4C0"/>
+    <rect x="314" y="130" width="52" height="52" fill="#E6E0CF"/>
+    <!-- row 3 -->
+    <rect x="158" y="182" width="52" height="52" fill="#EDE8DB"/>
+    <rect x="210" y="182" width="52" height="52" fill="#EAE5D7"/>
+    <rect x="262" y="182" width="52" height="52" fill="#BE4314"/>
+    <rect x="314" y="182" width="52" height="52" fill="#E6E0CF"/>
+    <!-- row 4 -->
+    <rect x="158" y="234" width="52" height="52" fill="#DFD8C5"/>
+    <rect x="210" y="234" width="52" height="52" fill="#E3DCCB"/>
+    <rect x="262" y="234" width="52" height="52" fill="#DFD8C5"/>
+    <rect x="314" y="234" width="52" height="52" fill="#BE4314" fill-opacity="0.8"/>
+  </g>
+
+  <g font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace" font-size="11.5" text-anchor="middle" fill="#17150F">
+    <text x="184" y="110" fill="#F4F1E9">.91</text><text x="236" y="110">.04</text><text x="288" y="110">.02</text><text x="340" y="110">.03</text>
+    <text x="184" y="162">.03</text><text x="236" y="162" fill="#F4F1E9">.88</text><text x="288" y="162">.06</text><text x="340" y="162">.03</text>
+    <text x="184" y="214">.01</text><text x="236" y="214">.02</text><text x="288" y="214" fill="#F4F1E9">.94</text><text x="340" y="214">.03</text>
+    <text x="184" y="266">.05</text><text x="236" y="266">.04</text><text x="288" y="266">.05</text><text x="340" y="266" fill="#F4F1E9">.86</text>
+  </g>
+
+  <text x="48" y="330" font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace" font-size="10" fill="#6C6659">PLACEHOLDER FIGURE — NOT A MEASURED RESULT</text>
+  <text x="572" y="330" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace" font-size="10" fill="#6C6659">ROWS ACTUAL · COLUMNS PREDICTED</text>
+</svg>
